@@ -35,11 +35,6 @@ header{
 
 .logo-block{
   display: flex;
-  /* width: calc(100% - 180px); */
-  /* margin: 0 auto; */
-  /* align-items: center; */
-
-  /* justify-content: center; */
 }
 
 .mobile-img{
@@ -298,12 +293,24 @@ ul{
   .container {
     width: calc(100% - 20px);
     margin: 0 auto;
+    /* max-height: 80vh; */
     
   }
   .container-info {
     width: calc(100% - 20px);
     margin: 0 auto;
     margin-top: 140px;
+  }
+  .container-info.first {
+    width: calc(100% - 20px);
+    margin: 0 auto;
+    margin-top: 20px;
+  }
+
+  .main-text{
+    position: absolute;
+    width: calc(100% - 40px);
+    bottom: 30px;
   }
   .main-title{
     font-size: 24px;
