@@ -1,0 +1,183 @@
+body{
+  font-family: "Commissioner", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper{
+  width: 100%;
+}
+
+.container{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: space-between;
+}
+
+header{
+  background-color: #ffffff;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  padding: 10px;
+  position: fixed;
+  z-index: 10;
+}
+
+.main-text{
+  max-width: 880px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 30px;
+  margin: 0 auto;
+}
+
+.main-title{
+  font-size: 48px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.main-subtitle{
+  font-size: 30px;
+  font-weight: 600;
+  color: #8C8C8C;
+}
+
+.button-block{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.main-button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  background-color: #F94F0D;
+  padding: 10px 0;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+}
+.button-text{
+  color: #8C8C8C;
+  font-size: 12px;
+}
+.main-img {
+  display: flex; 
+  position: relative;
+  /* justify-content: left;  */
+}
+
+.second-img{
+  position: absolute;
+  left: 280px;
+}
+
+.third-img{
+  position: absolute;
+  right: 0px;
+}
+
+.container-info{
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 140px;
+}
+
+.block-text{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.main-text-block{
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  border-radius: 16px;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  -ms-border-radius: 16px;
+  -o-border-radius: 16px;
+}
+
+.title{
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.subtitle{
+  font-size: 22px;
+}
+
+li{
+  font-size: 22px;
+}
+ul{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.survey-block{
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  align-items: center;
+  justify-content: center;
+}
+
+.survey-info{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.survey-form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.main-input{
+  font-family: "Commissioner", sans-serif;
+  font-size: 16px;
+  border: none;
+  border-bottom: 2px solid #D7D7D7;
+  background: #f2f2f2;
+  outline: none;
+  transition: 0.3s;
+  font-size: 16px;
+  width: 600px;
+  height: 20px;
+  border-bottom: 2px solid #D7D7D7;
+  box-shadow: none;
+  border-radius: unset;
+  padding-left: 10px;
+}
